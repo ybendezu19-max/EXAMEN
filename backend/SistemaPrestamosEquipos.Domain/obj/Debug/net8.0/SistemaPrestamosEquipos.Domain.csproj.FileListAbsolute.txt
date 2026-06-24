@@ -1,0 +1,44 @@
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Domain\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.deps.json
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Domain\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Domain\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.pdb
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.AssemblyInfoInputs.cache
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.AssemblyInfo.cs
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.csproj.CoreCompileInputs.cache
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\refint\SistemaPrestamosEquipos.Domain.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.pdb
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\ref\SistemaPrestamosEquipos.Domain.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.deps.json
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.pdb
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.AssemblyInfoInputs.cache
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.AssemblyInfo.cs
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.csproj.CoreCompileInputs.cache
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\refint\SistemaPrestamosEquipos.Domain.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.pdb
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\ref\SistemaPrestamosEquipos.Domain.dll
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.deps.json
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.dll
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.pdb
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.AssemblyInfoInputs.cache
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.AssemblyInfo.cs
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.dll
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\refint\SistemaPrestamosEquipos.Domain.dll
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.pdb
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\ref\SistemaPrestamosEquipos.Domain.dll
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.deps.json
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.dll
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.pdb
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.AssemblyInfoInputs.cache
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.AssemblyInfo.cs
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.csproj.CoreCompileInputs.cache
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.dll
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\refint\SistemaPrestamosEquipos.Domain.dll
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\SistemaPrestamosEquipos.Domain.pdb
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Domain\obj\Debug\net8.0\ref\SistemaPrestamosEquipos.Domain.dll

@@ -1,0 +1,76 @@
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.AssemblyInfo.cs
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.deps.json
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.runtimeconfig.json
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.pdb
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Application.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Application.pdb
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.pdb
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaP.1AE88F40.Up2Date
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\refint\SistemaPrestamosEquipos.Infrastructure.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.pdb
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.genruntimeconfig.cache
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\ref\SistemaPrestamosEquipos.Infrastructure.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.deps.json
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.runtimeconfig.json
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.pdb
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Application.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Application.pdb
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.pdb
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.AssemblyInfo.cs
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaP.1AE88F40.Up2Date
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\refint\SistemaPrestamosEquipos.Infrastructure.dll
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.pdb
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.genruntimeconfig.cache
+C:\Users\USER 17\3D Objects\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\ref\SistemaPrestamosEquipos.Infrastructure.dll
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.deps.json
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.runtimeconfig.json
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.dll
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.pdb
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Application.dll
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.dll
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Application.pdb
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.pdb
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.AssemblyInfo.cs
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaP.1AE88F40.Up2Date
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.dll
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\refint\SistemaPrestamosEquipos.Infrastructure.dll
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.pdb
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.genruntimeconfig.cache
+C:\Users\Usuario\Music\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\ref\SistemaPrestamosEquipos.Infrastructure.dll
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.deps.json
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.runtimeconfig.json
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.dll
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.pdb
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Application.dll
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.dll
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Application.pdb
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\bin\Debug\net8.0\SistemaPrestamosEquipos.Domain.pdb
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.csproj.AssemblyReference.cache
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.AssemblyInfoInputs.cache
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.AssemblyInfo.cs
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.csproj.CoreCompileInputs.cache
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaP.1AE88F40.Up2Date
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.dll
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\refint\SistemaPrestamosEquipos.Infrastructure.dll
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.pdb
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\SistemaPrestamosEquipos.Infrastructure.genruntimeconfig.cache
+C:\SistemaPrestamosEquipos\SistemaPrestamosEquipos\backend\SistemaPrestamosEquipos.Infrastructure\obj\Debug\net8.0\ref\SistemaPrestamosEquipos.Infrastructure.dll
